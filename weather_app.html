@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="weather.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <title>Weather Card</title>
+</head>
+<body>
+
+    <div class="card">
+
+        <div class="search-box">
+            <input type="text" placeholder="Search" id="searchInput">
+             <button class="location">
+               <i class="fa-solid fa-location-dot"></i>
+            </button>
+            <button class="searchBtn">
+                <i class ="fa-solid fa-magnifying-glass"></i>
+            </button>
+            
+        </div>
+
+        <div class="weather-icon">
+            <p class="date"></p>
+            ☁️🌤️
+        </div>
+
+        <h1 class-="temperature">22°C </h1>
+        <h2>New York</h2>
+
+        <div class="details">
+
+            <div class="detail">
+                <span>🌊</span>
+                <div>
+                    <h3 class="wea">Sunny</h3>
+                    <p>Weather</p>
+                </div>
+            </div>
+
+            <div class="detail">
+                <span>🍃</span>
+                <div>
+                    <h3 class="windSpeed">18 km/h</h3>
+                    <p>Wind Speed</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+<script src="weather.js"></script>
+
+</body>
+</html>
